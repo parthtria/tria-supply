@@ -1,7 +1,7 @@
 {
   "total_supply": 10000000000,
-  "circulating_supply": 3321286435,
-  "reserve_total": 6678713565,
+  "circulating_supply": 3423799693,
+  "reserve_total": 6576200307,
   "reserve_wallets": {
     "Magna vesting - Investors": 1361400000,
     "Magna vesting - Core Contributors": 1200000000,
@@ -11,11 +11,11 @@
     "Magna vesting - Ecosystem and Liquidity": 900000000,
     "Treasury Safe - Investors": 0,
     "Treasury Safe - Core Contributors": 0,
-    "Treasury Safe - Community": 102513258,
+    "Treasury Safe - Community": 0,
     "Treasury Safe - Community (Airdrop)": 0,
     "Treasury Safe - Foundation": 0,
     "Treasury Safe - Ecosystem and Liquidity": 0
   },
   "rpc": "https://ethereum-rpc.publicnode.com",
-  "updated_at": "2026-12-07T09:15:23Z"
+  "updated_at": "2026-12-07T23:05:58Z"
 }
